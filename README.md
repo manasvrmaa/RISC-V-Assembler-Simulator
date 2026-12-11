@@ -15,9 +15,3 @@ A Python-based RV32I assembler and instruction simulator developed as a four-per
 
 ## Design
 The project is organised around parsing, instruction encoding, two-pass assembly and label handling, error handling, decoding and simulation.
-
-## Usage and validation
-Refer to the original project documentation for invocation arguments, supported instructions and test cases. The private source was not available for review during this README revision, so no new test or compatibility claims are made.
-
-## Contributors
-Collaborative coursework by four team members. GitHub commit history records contributions; retain the original contributor credits and document individual responsibilities before public release.
